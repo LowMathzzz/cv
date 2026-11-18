@@ -27,7 +27,7 @@ function render(language) {
       <p>${t.loc} | <a href="mailto:mateoloechle@outlook.com">mateoloechle@outlook.com</a> | +51 942116054 |
         <a href="https://lowmath.dev">lowmath.dev</a></p>
       <p class="icons">
-        <a href="https://www.linkedin.com/in/mateo-italo-loechle-arias-186173329/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/linkedin.svg" alt="LinkedIn">LinkedIn</a>
+        <a href="https://www.linkedin.com/in/lowmathdev/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/linkedin.svg" alt="LinkedIn">LinkedIn</a>
         <a href="https://github.com/LowMathzzz"><img src="https://cdn.jsdelivr.net/npm/simple-icons@11.14.0/icons/github.svg" alt="GitHub">GitHub</a>
       </p>
     </header>
