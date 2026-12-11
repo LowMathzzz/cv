@@ -10,7 +10,7 @@ const translations = {
     sumItems: [
       'Backend developer con foco en Java y Spring Boot: APIs REST, WebSockets, WebHooks, modelado de datos y seguridad con JWT.',
       'Desarrollo móvil multiplataforma con Flutter y experiencia en proyectos web con Angular, Vue y React.',
-      'Trabajo con AWS (EC2, Lambda), Docker, CI/CD (GitHub Actions, Jenkins) y observabilidad con Grafana.',
+      'Trabajo con AWS (EC2, Lambda), Azure, Docker, CI/CD (GitHub Actions, Jenkins) y observabilidad con Grafana.',
       'Arquitecturas limpias y escalables: microservicios, event-driven, hexagonal y Clean Architecture, con testing en JUnit y Mockito.'
     ],
     education: 'EDUCACIÓN',
@@ -79,7 +79,7 @@ const translations = {
     sumItems: [
       'Backend developer focused on Java and Spring Boot: REST APIs, WebSockets, WebHooks, data modeling and JWT security.',
       'Cross-platform mobile development with Flutter and experience in web projects with Angular, Vue and React.',
-      'Work with AWS (EC2, Lambda), Docker, CI/CD (GitHub Actions, Jenkins) and observability with Grafana.',
+      'Work with AWS (EC2, Lambda), Azure, Docker, CI/CD (GitHub Actions, Jenkins) and observability with Grafana.',
       'Clean, scalable architectures: microservices, event-driven, hexagonal and Clean Architecture, with testing in JUnit and Mockito.'
     ],
     education: 'EDUCATION',
