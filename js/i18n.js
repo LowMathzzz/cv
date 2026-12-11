@@ -30,8 +30,9 @@ const translations = {
       'Desarrollé de punta a punta <b>AAS-NET</b>, un CRM para corredores de seguros que centraliza pólizas, cuotas y vencimientos, siniestros, clientes y subagentes, y reportes exportables.',
       'Construí un backend modular en Spring Boot 3 y Java 21: lógica de negocio, API REST documentada en OpenAPI y modelo de datos en PostgreSQL para operar toda la cartera desde un solo sistema.',
       'Aseguré la API con autenticación stateless (Spring Security + JWT) y hardening —validación de entrada, rate limiting, cabeceras seguras—, con control de acceso por roles (RBAC) para subagentes, administrativos y gerentes.',
-      'Implementé el cifrado de datos sensibles en reposo y reforcé la seguridad del frontend para proteger la información de clientes y pólizas.',
-      'Contenericé la aplicación con Docker y automaticé build y despliegue con CI/CD en GitHub Actions; entregué el sistema completo trabajando de forma remota y coordinando con el equipo en sitio.'
+      'Implementé el cifrado de datos sensibles en reposo con claves y secretos gestionados en <b>Azure Key Vault</b>, y reforcé la seguridad del frontend para proteger la información de clientes y pólizas.',
+      'Desplegué en <b>Microsoft Azure</b>: imágenes Docker en Azure Container Registry, publicadas en Azure App Service mediante CI/CD con GitHub Actions; documentos y reportes en Azure Blob Storage, y monitoreo con Azure Monitor y Application Insights.',
+      'Entregué el sistema completo trabajando de forma remota y coordinando con el equipo en sitio.'
     ],
     projects: 'PROYECTOS',
     projRole: 'Plataforma web de gestión operativa para restaurantes y parrillas',
@@ -47,7 +48,7 @@ const translations = {
     skills: 'HABILIDADES TÉCNICAS',
     skillRows: [
       ['Desarrollo de software', 'Java, Kotlin, Dart, Python, TypeScript, JavaScript, C#, C++'],
-      ['Cloud y DevOps', 'AWS (EC2, Lambda), Azure, GitHub Actions, Jenkins, Docker, CI/CD, Linux, Grafana'],
+      ['Cloud y DevOps', 'AWS (EC2, Lambda), Azure (App Service, Container Registry, Key Vault, Blob Storage, Monitor), GitHub Actions, Jenkins, Docker, CI/CD, Linux, Grafana'],
       ['Bases de datos', 'SQL, PostgreSQL, MongoDB, Redis'],
       ['Arquitectura y patrones de diseño', 'MVC, microservicios, arquitectura orientada a eventos, arquitectura hexagonal, Clean Architecture, APIs REST, WebSockets, WebHooks'],
       ['Frameworks y herramientas', 'Spring Boot, Flutter, Angular, Vue, React, JUnit, Mockito, Kafka, Stripe, Culqi, SendGrid'],
@@ -99,8 +100,9 @@ const translations = {
       'Built <b>AAS-NET</b> end to end, a CRM for insurance brokers that centralizes policies, installments and due dates, claims, clients and sub-agents, and exportable reports.',
       'Built a modular Spring Boot 3 / Java 21 backend: business logic, a REST API documented in OpenAPI and a PostgreSQL data model to run the whole portfolio from a single system.',
       'Secured the API with stateless authentication (Spring Security + JWT) and hardening —input validation, rate limiting, secure headers—, with role-based access control (RBAC) for sub-agents, administrative staff and managers.',
-      'Implemented encryption of sensitive data at rest and hardened frontend security to protect client and policy data.',
-      'Containerized the app with Docker and automated build and deployment with CI/CD on GitHub Actions; delivered the complete system working remotely and coordinating with the on-site team.'
+      'Implemented encryption of sensitive data at rest with keys and secrets managed in <b>Azure Key Vault</b>, and hardened frontend security to protect client and policy data.',
+      'Deployed on <b>Microsoft Azure</b>: Docker images in Azure Container Registry, released to Azure App Service through CI/CD with GitHub Actions; documents and reports in Azure Blob Storage, and monitoring with Azure Monitor and Application Insights.',
+      'Delivered the complete system working remotely and coordinating with the on-site team.'
     ],
     projects: 'PROJECTS',
     projRole: 'Operations management web platform for restaurants and grills',
@@ -116,7 +118,7 @@ const translations = {
     skills: 'TECHNICAL SKILLS',
     skillRows: [
       ['Software development', 'Java, Kotlin, Dart, Python, TypeScript, JavaScript, C#, C++'],
-      ['Cloud & DevOps', 'AWS (EC2, Lambda), Azure, GitHub Actions, Jenkins, Docker, CI/CD, Linux, Grafana'],
+      ['Cloud & DevOps', 'AWS (EC2, Lambda), Azure (App Service, Container Registry, Key Vault, Blob Storage, Monitor), GitHub Actions, Jenkins, Docker, CI/CD, Linux, Grafana'],
       ['Databases', 'SQL, PostgreSQL, MongoDB, Redis'],
       ['Architecture & design patterns', 'MVC, microservices, event-driven architecture, hexagonal architecture, Clean Architecture, REST APIs, WebSockets, WebHooks'],
       ['Frameworks & tools', 'Spring Boot, Flutter, Angular, Vue, React, JUnit, Mockito, Kafka, Stripe, Culqi, SendGrid'],
