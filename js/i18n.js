@@ -35,7 +35,7 @@ const translations = {
       'Entregué el sistema completo trabajando de forma remota y coordinando con el equipo en sitio.'
     ],
     projects: 'PROYECTOS',
-    hydroRole: 'Plataforma de microservicios para controlar el consumo de agua — Team Leader (equipo de 6)',
+    hydroRole: 'Plataforma de microservicios para controlar el consumo de agua — Team Leader',
     hydroPlace: 'Proyecto académico destacado, UPC',
     hydroDate: '2026',
     hydroItems: [
@@ -115,7 +115,7 @@ const translations = {
       'Delivered the complete system working remotely and coordinating with the on-site team.'
     ],
     projects: 'PROJECTS',
-    hydroRole: 'Microservices platform for tracking water consumption — Team Leader (team of 6)',
+    hydroRole: 'Microservices platform for tracking water consumption — Team Leader',
     hydroPlace: 'Featured academic project, UPC',
     hydroDate: '2026',
     hydroItems: [
