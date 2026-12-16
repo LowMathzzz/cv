@@ -39,6 +39,7 @@ function render(language) {
     <h2>${t.experience}</h2>
     ${entry('Arias y Arias Corredores de Seguros', t.expRole, t.expPlace, t.expDate, t.expItems)}
     <h2>${t.projects}</h2>
+    ${entry('HydroSmart', t.hydroRole, t.hydroPlace, t.hydroDate, t.hydroItems)}
     ${entry('DoxaCore', t.projRole, t.projPlace, t.projDate, t.projItems)}
     <h2>${t.skills}</h2>
     ${ul(t.skillRows.map(([key, value]) => `<b>${key}:</b> ${value}`), 'skills')}

@@ -35,6 +35,16 @@ const translations = {
       'Entregué el sistema completo trabajando de forma remota y coordinando con el equipo en sitio.'
     ],
     projects: 'PROYECTOS',
+    hydroRole: 'Plataforma de microservicios para controlar el consumo de agua — Team Leader (equipo de 6)',
+    hydroPlace: 'Proyecto académico destacado, UPC',
+    hydroDate: '2026',
+    hydroItems: [
+      'Lideré el desarrollo y la integración técnica de una plataforma donde propietarios e inquilinos siguen su consumo de agua en litros y soles, con metas, alertas de posibles fugas, reportes y pagos.',
+      'Construí 8 microservicios con DDD en Java, Go, Python y TypeScript, con bases de datos separadas por servicio y comunicación por RabbitMQ (RPC y eventos), patrón outbox y consumidores idempotentes.',
+      'Implementé la ingesta de lecturas IoT simuladas por MQTT en Go y MongoDB, con deduplicación, y el cálculo de consumo, tarifas por tramos y alertas en Python.',
+      'Desplegué en <b>Google Cloud</b> (São Paulo): contenedores Docker en una red privada de Compute Engine, secretos en Secret Manager, réplica en una segunda zona y panel en Cloud Monitoring.',
+      '<i>Stack:</i> Java 21, Spring Boot 4, Go, Python (FastAPI), TypeScript, Next.js, RabbitMQ, MQTT, PostgreSQL, MongoDB, Docker, Google Cloud.'
+    ],
     projRole: 'Plataforma web de gestión operativa para restaurantes y parrillas',
     projPlace: 'Proyecto personal',
     projDate: '2025 – Presente',
@@ -105,6 +115,16 @@ const translations = {
       'Delivered the complete system working remotely and coordinating with the on-site team.'
     ],
     projects: 'PROJECTS',
+    hydroRole: 'Microservices platform for tracking water consumption — Team Leader (team of 6)',
+    hydroPlace: 'Featured academic project, UPC',
+    hydroDate: '2026',
+    hydroItems: [
+      'Led the development and technical integration of a platform where property owners and tenants track their water use in liters and soles, with goals, possible-leak alerts, reports and payments.',
+      'Built 8 microservices with DDD in Java, Go, Python and TypeScript, with separate databases per service and RabbitMQ communication (RPC and events), the outbox pattern and idempotent consumers.',
+      'Implemented ingestion of simulated IoT readings over MQTT in Go and MongoDB, with deduplication, and the consumption, tiered-rate and alert calculations in Python.',
+      'Deployed on <b>Google Cloud</b> (São Paulo): Docker containers on a private Compute Engine network, secrets in Secret Manager, a replica in a second zone and a Cloud Monitoring dashboard.',
+      '<i>Stack:</i> Java 21, Spring Boot 4, Go, Python (FastAPI), TypeScript, Next.js, RabbitMQ, MQTT, PostgreSQL, MongoDB, Docker, Google Cloud.'
+    ],
     projRole: 'Operations management web platform for restaurants and grills',
     projPlace: 'Personal project',
     projDate: '2025 – Present',
